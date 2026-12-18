@@ -106,5 +106,40 @@
     ],
     "meeting_url": "https://meet.google.com/ciq-hssn-xnk",
     "abstract": "Many algorithms used to train machine-learning models can be understood as discretizations of simple dynamical systems. A basic example is gradient descent: in continuous time, it becomes a gradient flow, where a point moves downhill along an energy landscape. Adding momentum leads instead to a second-order equation that resembles a damped mechanical system, with inertia, friction, and potential energy.\n\nIn this talk, I will use these elementary examples to illustrate how a dynamical-systems viewpoint can help us understand optimization algorithms. We will see how energy dissipation explains convergence and why introducing inertia can make the dynamics very different from ordinary gradient descent. I will emphasize intuition and simple examples rather than technical results.\n\nThen, I will briefly discuss how the same ideas extend beyond the motion of a single point. In many problems, the evolving state can instead be an interacting system of particles or even an entire probability distribution. This leads naturally to gradient flows and inertial dynamics on spaces of probability measures. I will end with a short example from recent work showing how this viewpoint can be used to interpret and design dynamics appearing in neural-network architectures.\n\nNo prior knowledge of optimization, optimal transport, or machine learning will be assumed."
+  },
+  {
+    "date": "2027-01-08",
+    "time": "14:00",
+    "timezone": "Europe/Rome",
+    "duration_minutes": 60,
+    "title": "3D pattern formation of a protein–membrane suspension",
+    "speaker": "Amélie Chardac",
+    "photo": "https://github.com/dynamics-cafe/dynamics-cafe.github.io/releases/download/speaker-photos/amelie-chardac.webp",
+    "photo_focus": "50% 36%",
+    "photo_zoom": 1.3,
+    "speaker_links": [
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?user=RurcfkEAAAAJ&hl=en"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/am%C3%A9lie-chardac-phd-987528178/"
+      }
+    ],
+    "affiliation": [
+      "Gulliver, ESPCI Paris-PSL",
+      "CNRS",
+      "Paris, France"
+    ],
+    "keywords": [
+      "Self-organization",
+      "Out-of-equilibrium systems",
+      "Reaction-diffusion",
+      "Pattern formation",
+      "Linear stability analysis"
+    ],
+    "meeting_url": "https://meet.google.com/gds-ennr-xou",
+    "abstract": "How do proteins self-organize in crowded, heterogeneous 3D environments? This question is crucial to many biological functions relying on chemical pattern formation, such as cell division and embryogenesis. While reaction-diffusion processes provide a general mechanism for the emergence of spatio-temporal organization in nonequilibrium systems, our understanding is largely limited to continuous 2D substrates. Inside cells, however, membrane-binding proteins can interact with fragmented and mobile membranes. How does the dispersion of reaction sites affect pattern formation?\n\nIn this talk, I show how MinDE proteins, a prototypical pattern-forming system from E. coli, generate robust 3D spatio-temporal patterns when interacting with a suspension of nanoscale liposomes, including dynamical states with no counterpart on continuous membranes.\n\nCombining in vitro experiments with numerical simulations and linear stability analysis of a coarse-grained reaction-diffusion model, we identify the physical parameters governing 3D pattern formation. We demonstrate that membrane fragmentation effectively rescales biochemical binding kinetics and diffusion rates, two key parameters controlling the onset and wavelength of the instability [1].\n\nTo attend this talk, no expertise in biology or protein systems is required.\n\n[1] A. Chardac et al., 3D pattern formation of a protein-membrane suspension, PNAS (2025)."
   }
 ]
