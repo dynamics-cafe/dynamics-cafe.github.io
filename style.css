@@ -2161,9 +2161,11 @@ footer a {
   text-transform: uppercase;
 }
 
+/* sits at the bottom of the card, so the links line up across a row */
 .barista-links {
   justify-content: center;
-  margin: 16px 0 0;
+  margin: auto 0 0;
+  padding-top: 16px;
 }
 
 .baristas-cta {

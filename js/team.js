@@ -32,7 +32,7 @@
     img.src = holder.dataset.src;
   });
 
-  fetch("data/organizers.json?v=20261124b")
+  fetch("data/organizers.json?v=20261222a")
     .then(r => r.json())
     .then(list => {
       if (faces) {
@@ -48,7 +48,7 @@
             ${(o.affiliation || []).length ? `<p class="barista-affiliation">${o.affiliation.map(esc).join("<br>")}</p>` : ""}
             ${o.bio ? `<p class="barista-bio">${esc(o.bio)}</p>` : ""}
             ${o.coffee ? `<p class="barista-coffee"><span>Usual order</span>${esc(o.coffee)}</p>` : ""}
-            ${(o.links || []).length ? `<p class="speaker-links barista-links">${o.links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a>`).join("")}</p>` : ""}
+            ${(o.links || []).length ? `<p class="speaker-links barista-links">${o.links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(l.label)} of ${esc(o.name)}">${esc(l.label)}</a>`).join("")}</p>` : ""}
           </article>`).join("");
         fallback(grid);
       }
