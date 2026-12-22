@@ -9,7 +9,7 @@
     "bio": "",
     "coffee": "",
     "photo": "https://github.com/dynamics-cafe/dynamics-cafe.github.io/releases/download/speaker-photos/matteo-allione.webp",
-    "links": []
+    "link": ""
   },
   {
     "name": "Valentina Barletta",
@@ -21,7 +21,7 @@
     "bio": "",
     "coffee": "",
     "photo": "https://github.com/dynamics-cafe/dynamics-cafe.github.io/releases/download/speaker-photos/valentina-barletta.webp",
-    "links": []
+    "link": ""
   },
   {
     "name": "Ilaria Cunico",
@@ -33,12 +33,7 @@
     "bio": "",
     "coffee": "",
     "photo": "https://github.com/dynamics-cafe/dynamics-cafe.github.io/releases/download/speaker-photos/ilaria-cunico.webp",
-    "links": [
-      {
-        "label": "Website",
-        "url": "https://icunico.github.io/"
-      }
-    ]
+    "link": "https://icunico.github.io/"
   },
   {
     "name": "Aran Dabbaghchi",
@@ -50,12 +45,7 @@
     "bio": "",
     "coffee": "",
     "photo": "https://github.com/dynamics-cafe/dynamics-cafe.github.io/releases/download/speaker-photos/aran-dabbaghchi.webp",
-    "links": [
-      {
-        "label": "University profile",
-        "url": "https://experts.exeter.ac.uk/44720-aran-dabbaghchi"
-      }
-    ]
+    "link": "https://experts.exeter.ac.uk/44720-aran-dabbaghchi"
   },
   {
     "name": "Matteo Gallo",
@@ -68,6 +58,6 @@
     "bio": "",
     "coffee": "",
     "photo": "https://github.com/dynamics-cafe/dynamics-cafe.github.io/releases/download/speaker-photos/matteo-gallo.webp",
-    "links": []
+    "link": ""
   }
 ]

@@ -1,7 +1,7 @@
 /*
   The organisers ("baristas"), from data/organizers.json.
   - On the home page: a row of faces in the "Behind the counter" teaser.
-  - On baristas.html: one card each (photo, role, affiliation, a few lines, their usual coffee, links).
+  - On baristas.html: one card each (photo, role, affiliation, a few lines, their usual coffee, a link to know more).
   Empty fields are simply left out. Photos come from the speaker-photos release, never from the repository.
 */
 (() => {
@@ -32,7 +32,7 @@
     img.src = holder.dataset.src;
   });
 
-  fetch("data/organizers.json?v=20261222a")
+  fetch("data/organizers.json?v=20261222b")
     .then(r => r.json())
     .then(list => {
       if (faces) {
@@ -48,7 +48,7 @@
             ${(o.affiliation || []).length ? `<p class="barista-affiliation">${o.affiliation.map(esc).join("<br>")}</p>` : ""}
             ${o.bio ? `<p class="barista-bio">${esc(o.bio)}</p>` : ""}
             ${o.coffee ? `<p class="barista-coffee"><span>Usual order</span>${esc(o.coffee)}</p>` : ""}
-            ${(o.links || []).length ? `<p class="speaker-links barista-links">${o.links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(l.label)} of ${esc(o.name)}">${esc(l.label)}</a>`).join("")}</p>` : ""}
+            ${o.link ? `<p class="speaker-links barista-links"><a href="${esc(o.link)}" target="_blank" rel="noopener noreferrer" aria-label="More about ${esc(o.name)}">More about ${esc(o.name.split(" ")[0])}</a></p>` : ""}
           </article>`).join("");
         fallback(grid);
       }
